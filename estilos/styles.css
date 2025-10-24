@@ -1,0 +1,62 @@
+body {
+    font-family: Arial, sans-serif;/* Fuente legible */
+    background-color: #f0f2f5;/* Color de fondo suave */
+    margin: 0;/* Elimina márgenes predeterminados */
+    padding: 0px;/* Elimina relleno predeterminado */
+}
+
+.container {
+    max-width: 500px;/* Ajusta el ancho máximo del contenedor */
+    margin: 40px auto;/* Centra el contenedor horizontalmente */
+    background: white;/* Fondo blanco para el contenedor */
+    padding: 20px 30px;/* Espaciado interno */
+    border-radius: 12px;/* Bordes redondeados */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);/* Sombra suave */
+}
+
+h1, h2 {
+    text-align: center;/* Centra los títulos */
+    color: #333;/* Color de texto oscuro */
+}
+
+form {
+    display: flex;/* Usa flexbox para el formulario */
+    flex-direction: column;/* Coloca los elementos en columna solo se usa cuando el display es flex*/
+    margin-bottom: 20px;/* Espacio inferior */
+}
+
+form input {
+    margin: 8px 0;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+button {
+    padding: 10px;
+    background: #5cb85c;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;/* Cambia el cursor al pasar sobre el botón */
+    transition: background 0.2s ease;/* Transición suave para el fondo */
+}
+
+button:hover {
+    background: #0a5f0a;
+}
+
+.lista {
+     display: flex;
+    flex-direction: column;
+    gap: 10px;/* Nace de flex, Espacio entre elementos de la lista */
+}
+.alumno {
+    background: #fafafa;
+    padding: 12px;
+    border-left: 5px solid #4CAF50;
+    border-radius: 6px;
+    font-size: 15px;
+    color: #444;
+}

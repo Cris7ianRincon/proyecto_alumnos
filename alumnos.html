@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Alumnos</title>
+    <link rel="stylesheet" href="estilos/styles.css">
+</head>
+<body>
+    <div class="container">
+    
+        <h1>Registro de Alumnos</h1>
+        
+        <form id="formalumnos">
+            
+            <input type="text" id="nombre" placeholder="nombre" required>
+            <input type="number" id="edad" placeholder="edad" required>
+            <input type="text" id="curso" placeholder="curso" required>
+
+            <button type="submit">Agregar Alumno</button>
+        </form>
+        <h2>Lista de Alumnos</h2>
+        <div id="listaDeAlumnos" class="lista"></div>
+    </div>
+    <script src="scripts/app.js"></script>
+
+</body>
+</html>
